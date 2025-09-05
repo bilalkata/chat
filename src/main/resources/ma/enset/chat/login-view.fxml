@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox spacing="12" alignment="CENTER"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ma.enset.chat.controllers.LoginController">
+    <Label text="Chat – Connexion" styleClass="title"/>
+    <GridPane hgap="10" vgap="10">
+        <columnConstraints>
+            <ColumnConstraints halignment="RIGHT"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+        <Label text="Hôte:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="hostField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Port:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="portField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Label text="Nom d'utilisateur:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="userField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+    </GridPane>
+    <Button text="Se connecter" onAction="#connect" maxWidth="Infinity"/>
+    <Label fx:id="errorLabel" styleClass="error"/>
+</VBox>

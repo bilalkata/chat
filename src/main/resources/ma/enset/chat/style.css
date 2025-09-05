@@ -1,0 +1,6 @@
+.root { -fx-font-family: "Segoe UI", Arial; -fx-padding: 16; }
+.title { -fx-font-size: 20px; -fx-font-weight: bold; }
+.error { -fx-text-fill: #c0392b; }
+.tool-bar { -fx-background-color: linear-gradient(to bottom, #f8f8f8, #eaeaea); }
+.button { -fx-background-radius: 6; }
+.list-view { -fx-background-insets: 0; }

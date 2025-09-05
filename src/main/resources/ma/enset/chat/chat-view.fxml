@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ma.enset.chat.controllers.ChatController">
+
+    <top>
+        <ToolBar>
+            <Label text="Salon de discussion"/>
+            <Pane HBox.hgrow="ALWAYS"/>
+            <Label fx:id="statusLabel"/>
+            <Button text="Utilisateurs" onAction="#refreshUsers"/>
+            <Button text="Quitter" onAction="#closeApp"/>
+        </ToolBar>
+    </top>
+
+    <left>
+        <VBox spacing="8" prefWidth="220">
+            <Label text="Connectés"/>
+            <ListView fx:id="usersView"/>
+            <ToggleButton fx:id="privToggle" text="Privé → utilisateur sélectionné"/>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="8">
+            <ListView fx:id="messagesView" VBox.vgrow="ALWAYS"/>
+            <HBox spacing="8">
+                <TextField fx:id="inputField" HBox.hgrow="ALWAYS" promptText="Votre message..."/>
+                <Button text="Envoyer" onAction="#sendMessage"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
